@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import "./App.css";
 
 function App() {
-  const API_URL = "http://localhost:4040/employees";
+  const API_URL = "https://ems-backend-mongodb.onrender.com/employees";
 
   const [employees, setEmployees] = useState([]);
 
